@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    int n = 7, i, isPrime = 1;
+
+    for (i = 2; i < n ; i++) {
+        if (n % i == 0) {
+            isPrime = 0;
+            break;
+        }
+    }
+
+    if (isPrime)
+        printf("%d is a prime number.", n);
+    else
+        printf("%d is not a prime number.", n);
+
+    return 0;
+}
